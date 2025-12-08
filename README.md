@@ -7,13 +7,13 @@ An MCP (Model Context Protocol) server that analyzes webpage screenshots to extr
 ### Install from GitHub
 
 ```bash
-pip install git+https://github.com/your-username/layout-detector-mcp.git
+pip install git+https://github.com/katlis/layout-detector-mcp.git
 ```
 
 ### Or clone and install locally
 
 ```bash
-git clone https://github.com/your-username/layout-detector-mcp.git
+git clone https://github.com/katlis/layout-detector-mcp.git
 cd layout-detector-mcp
 pip install .
 ```
