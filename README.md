@@ -21,7 +21,7 @@ pip install .
 Verify installation:
 
 ```bash
-python -c "from layout_detector import server; print('OK')"
+python3 -c "from layout_detector import server; print('OK')"
 ```
 
 ## Configuration
@@ -192,7 +192,7 @@ pip install opencv-python-headless
 1. Check your settings file path is correct
 2. Ensure the command path is absolute (for source installs)
 3. Restart Claude Code after changing settings
-4. Run `python test_install.py` to verify the package works
+4. Run `python3 test_install.py` to verify the package works
 
 ### Low confidence matches
 
@@ -208,7 +208,7 @@ pip install -e ".[dev]"
 pytest
 
 # Test installation
-python test_install.py
+python3 test_install.py
 ```
 
 ## Requirements
