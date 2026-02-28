@@ -1,5 +1,5 @@
 [project]
-name = "layout-detector-mcp"
+name = "iflow-mcp_katlis-layout-detector-mcp"
 version = "0.1.0"
 description = "MCP server for analyzing webpage screenshots and extracting layout relationships"
 readme = "README.md"
